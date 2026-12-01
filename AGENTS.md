@@ -1,0 +1,3 @@
+# Agent instructions
+
+Read README.md and PLAN.md first. Build a minimal native SwiftUI app with Core Motion; no backend or third-party dependencies. Use an Xcode project that builds from a clean checkout. Keep UI, motion capture, pickup detection, classifier and recording separate. Prefer small testable pure Swift components and dependency injection for simulated motion. Add unit tests for detector, classifier, override and uncertain predictions. Use a physical device for sensor validation; simulator tests cannot validate pickup inference. Never fabricate sensor results or accuracy. Do not commit personal sensor recordings. Document build/test commands and any unverified behavior. Prioritize a runnable UI and labeled data collection before model tuning.
